@@ -1,0 +1,18 @@
+# Arduino build output
+/build/
+/.build/
+*.elf
+*.hex
+*.eep
+*.bin
+*.map
+
+# Local editor and operating system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local environment files
+.env
+.env.*
